@@ -1,4 +1,4 @@
-Turbofan Engine Remaining Useful Life (RUL) Predictor Dashboard
+### Turbofan Engine Remaining Useful Life (RUL) Predictor Dashboard
 This repository houses an end-to-end Machine Learning deployment pipeline that predicts the Remaining Useful Life (RUL) of turbofan engines using simulated sensor logs from the famous NASA CMAPSS FD001 dataset. The predictive engine utilizes a deep Stacked LSTM recurrent neural network built in Keras, presented in an interactive dashboard using Streamlit and Plotly.
 
 📊 Model Performance Results
